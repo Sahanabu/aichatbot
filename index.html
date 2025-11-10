@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant - Learn AI from Basic to Advanced</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard" id="dashboard">
+        <nav class="top-nav">
+            <div class="nav-left">
+                <button id="sidebarToggle" class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="nav-logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Study Assistant</span>
+                </div>
+            </div>
+            <div class="nav-right">
+                <button id="clearButton" class="nav-button">
+                    <i class="fas fa-trash"></i>
+                    <span>Clear</span>
+                </button>
+                <button id="themeToggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="shareButton" class="nav-button">
+                    <i class="fas fa-share"></i>
+                    <span>Share</span>
+                </button>
+            </div>
+        </nav>
+
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>AI Syllabus Modules</h2>
+                <p>BCS515B - Semester V</p>
+            </div>
+            <div class="module-list">
+                <div class="module-item active" data-module="1" data-title="Introduction to AI & Intelligent Agents" data-progress="0">
+                    <div class="module-icon">📖</div>
+                    <div class="module-content">
+                        <h3>Module 1</h3>
+                        <p>Introduction to AI & Intelligent Agents</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="module-item" data-module="2" data-title="Problem-solving & Search Strategies" data-progress="0">
+                    <div class="module-icon">🤖</div>
+                    <div class="module-content">
+                        <h3>Module 2</h3>
+                        <p>Problem-solving & Search Strategies</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="module-item" data-module="3" data-title="Advanced Problem-solving & Logical Agents" data-progress="0">
+                    <div class="module-icon">🧠</div>
+                    <div class="module-content">
+                        <h3>Module 3</h3>
+                        <p>Advanced Problem-solving & Logical Agents</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="module-item" data-module="4" data-title="First Order Logic & Inference" data-progress="0">
+                    <div class="module-icon">🔧</div>
+                    <div class="module-content">
+                        <h3>Module 4</h3>
+                        <p>First Order Logic & Inference</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="module-item" data-module="5" data-title="Advanced Inference & Classical Planning" data-progress="0">
+                    <div class="module-icon">🚀</div>
+                    <div class="module-content">
+                        <h3>Module 5</h3>
+                        <p>Advanced Inference & Classical Planning</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number" id="topicsLearned">0</span>
+                        <span class="stat-label">Topics Learned</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="overallProgress">0%</span>
+                        <span class="stat-label">Progress</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="chat-info">
+                        <h3 id="currentModule">Module 1: Introduction to AI & Intelligent Agents</h3>
+                        <p>Chat with your AI Study Assistant</p>
+                    </div>
+                </div>
+
+                <div id="chatMessages" class="chat-messages">
+                    <div class="welcome-message">
+                        <div class="welcome-icon">🤖</div>
+                        <h2>Welcome to AI Study Assistant!</h2>
+                        <p>I'm here to guide you through the BCS515B Artificial Intelligence syllabus for Semester V.</p>
+                        <p>Select a module from the sidebar or ask me anything about AI!</p>
+                    </div>
+                </div>
+
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <input type="text" id="userInput" placeholder="Ask about AI concepts, modules, or get help with your studies..." maxlength="500">
+                        <button id="sendButton">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Send</span>
+                        </button>
+                    </div>
+                    <div class="input-hint">Press Enter to send • Conversations are saved automatically</div>
+                </div>
+            </div>
+
+            <footer class="footer">
+                <div class="disclaimer">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Educational tool only. Not a substitute for formal education.</span>
+                </div>
+                <div class="copyright">
+                    <p>© 2025 AI Study Assistant | <a href="#">Privacy</a> | <a href="#">Terms</a></p>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
